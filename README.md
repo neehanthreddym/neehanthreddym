@@ -9,8 +9,6 @@
 
 I build machine-learning pipelines, LLM applications, and analytical reporting tools using Python and SQL. My work spans EEG classification, retrieval evaluation, CRM automation, and regulatory-data analysis.
 
-Worked as an AI R&D Intern at the University of Memphis, on EEG seizure classification, patient-aware evaluation, and reproducible experiments. I hold an M.S. in Data Science.
-
 ## Technical strengths
 | Area | Technologies |
 |---|---|
